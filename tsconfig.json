@@ -1,11 +1,13 @@
 {
   "compilerOptions": {
-    "checkJs": true,
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
     "allowJs": true,
+    "checkJs": true,
     "noEmit": true,
-    "types": ["vitest/globals"],
-    "module": "ESNext",
-    "target": "ESNext"
+    "types": ["vitest/globals"]
   },
   "include": ["src", "tests"]
 }
