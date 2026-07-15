@@ -1,18 +1,40 @@
 📦 Setup Dev Mobile (Termux + Acode)
-🧠 Visão geral
-Este projeto usa ferramentas padrão do ecossistema JavaScript para garantir:
-qualidade de código
-padronização
-menos bugs (principalmente código gerado por IA)
-workflow profissional mesmo no celular
+?# ⚙️ Setup Dev Mobile
 
-🛠️ Ferramentas e o que cada uma faz
-🔍 ESLint
-Detecta erros e más práticas no código JavaScript.
-👉 Te ajuda a:
-evitar bugs
-manter padrão de código
-entender erros que a IA deixa passar
+Projeto focado em desenvolvedores que trabalham **100% pelo celular**, utilizando **Termux + Acode**, com foco em produtividade, organização e qualidade de código.
+
+---
+
+## 📱 Contexto
+
+Este projeto foi criado para provar que é possível manter um fluxo profissional de desenvolvimento **sem computador**, aplicando:
+
+- Boas práticas de código
+- Validação automática
+- Testes
+- Integração contínua (CI)
+
+---
+
+## 🚀 Tecnologias utilizadas
+
+- Node.js
+- ESLint (lint de código)
+- Prettier (formatação)
+- TypeScript (checagem de tipos em JS)
+- Vitest (testes automatizados)
+- Git + GitHub
+- GitHub Actions (CI)
+
+---
+
+## 🧪 Funcionalidades
+
+### ✔ Lint automático
+Detecta e corrige problemas no código:
+```bash
+npm run lint
+npm run lint:fix
 
 🎨 Prettier
 Formata automaticamente o código.
@@ -87,14 +109,3 @@ npm test
 git add .
 git commit -m "feat: ..."
 git push
-🧱 Pipeline mental (ESSENCIAL)
-Sempre siga isso:
-
-IA → ESLint → TypeScript → Testes → Commit
-Se pular isso, você vai acumular bug.
-📱 Otimizações Mobile (seu cenário)
-Evite ferramentas pesadas (ex: Docker)
-Prefira CLI leve (eslint, tsc, vitest)
-Use tmux pra multitarefa
-Use ripgrep ao invés de IDE search
-Rode servidor leve:
